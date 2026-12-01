@@ -1,18 +1,1 @@
-apiVersion: argoproj.io/v1alpha1
-  kind: Application
-metadata:
-  name: pickleball-booking
-  namespace: argocd
-spec:
-  project: default
-source:
-  repoURL: https://github.com/Andinoone/k8s-lab.git
-targetRevision: main
-  path: pickle
-destination:
- server: https://kubernetes.default.svc 
- namespace: default
-syncPolicy:
-  automated:
-  prune: true
-selfHeal: true
+{"apiVersion":"argoproj.io/v1alpha1","kind":"Application","metadata":{"name":"pickleball-booking","namespace":"argocd"},"spec":{"project":"default","source":{"repoURL":"https://github.com/Andinoone/k8s-lab.git","targetRevision":"main","path":"pickle"},"destination":{"server":"https://kubernetes.default.svc","namespace":"default"},"syncPolicy":{"automated":{"prune":true,"selfHeal":true}}}}
