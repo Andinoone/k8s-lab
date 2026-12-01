@@ -31,6 +31,8 @@ spec:
         envFrom:
         - configMapRef:
             name: pickleball-config
+        - secretRef:
+            name: pickleball-env
         resources:
           requests:
             memory: "64Mi"
