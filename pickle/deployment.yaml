@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
       - name: pickleball-booking
-        image: test-pickleball-app:latest
+        image: test-pickleball-app:v2
         imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 80
