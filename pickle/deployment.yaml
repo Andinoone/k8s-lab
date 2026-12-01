@@ -6,7 +6,6 @@ metadata:
   labels:
     app: pickleball-booking
 spec:
-  replicas: 2
   strategy:
     type: RollingUpdate
     rollingUpdate:
